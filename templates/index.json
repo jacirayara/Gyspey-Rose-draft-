@@ -310,7 +310,6 @@
     "pay_it_forward": {
       "type": "gypsey-video-story",
       "settings": {
-        "video": "shopify://files/videos/Gypsey-Rose-Pay-It-Forward.mp4",
         "sound_label": "Tap for sound",
         "sound_off_label": "Sound on",
         "eyebrow": "Pay it forward",
