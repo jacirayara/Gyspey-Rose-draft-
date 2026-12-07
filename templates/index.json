@@ -317,7 +317,8 @@
         "text": "<p>We’ve decided to do something slightly different. Every now and then, your beautiful package will have a gift inside – it’s a garment.</p><p>No strings attached. Please pay it forward – just to say thank you, from us to you.</p>",
         "button_label": "Shop New In",
         "button_link": "/collections/all?sort_by=created-descending",
-        "anchor": "pay-it-forward"
+        "anchor": "pay-it-forward",
+        "video": "shopify://files/videos/Gypsey-Rose-Pay-It-Forward.mp4"
       }
     }
   },
