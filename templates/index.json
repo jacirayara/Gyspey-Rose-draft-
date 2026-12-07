@@ -306,12 +306,27 @@
         "padding_top": 32,
         "padding_bottom": 40
       }
+    },
+    "pay_it_forward": {
+      "type": "gypsey-video-story",
+      "settings": {
+        "video": "",
+        "sound_label": "Tap for sound",
+        "sound_off_label": "Sound on",
+        "eyebrow": "Pay it forward",
+        "heading": "A gift, from one woman to another",
+        "text": "<p>We’ve decided to do something slightly different. Every now and then, your beautiful package will have a gift inside – it’s a garment.</p><p>No strings attached. Please pay it forward – just to say thank you, from us to you.</p>",
+        "button_label": "Shop New In",
+        "button_link": "/collections/all?sort_by=created-descending",
+        "anchor": "pay-it-forward"
+      }
     }
   },
   "order": [
     "hero",
     "trust_bar",
     "new_in",
+    "pay_it_forward",
     "categories",
     "gypsey_story",
     "gypsey_faq",
