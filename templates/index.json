@@ -167,6 +167,20 @@
         "button_link": "/collections/all?sort_by=created-descending"
       }
     },
+    "pay_it_forward": {
+      "type": "gypsey-video-story",
+      "settings": {
+        "video": "shopify://files/videos/Gypsey-Rose-Pay-It-Forward.mp4",
+        "sound_label": "Tap for sound",
+        "sound_off_label": "Sound on",
+        "eyebrow": "Pay it forward",
+        "heading": "A gift, from one woman to another",
+        "text": "<p>For a little while now, every online order has been finding its way to its new home with an unexpected surprise, an extra garment and a little gift from us. 🤍</p><p>It’s our way of paying it forward, spreading some kindness and adding a little unexpected joy to your day. And the beautiful messages we’ve received in return have warmed our hearts more than you know.</p><p>The idea is simple: perhaps it’s a little treat just for you, or perhaps you’ll pass it along to someone who would love it just as much.</p><p>Because we believe that lovely things are even lovelier when shared.</p><p>A little kindness, a little surprise, and a whole lot of love from us to you.</p>",
+        "button_label": "Shop New In",
+        "button_link": "/collections/all?sort_by=created-descending",
+        "anchor": "pay-it-forward"
+      }
+    },
     "categories": {
       "type": "gypsey-category-tiles",
       "blocks": {
@@ -307,18 +321,14 @@
         "padding_bottom": 40
       }
     },
-    "pay_it_forward": {
-      "type": "gypsey-video-story",
+    "custom_liquid_TY6Kg7": {
+      "type": "custom-liquid",
+      "name": "t:sections.custom-liquid.presets.name",
       "settings": {
-        "sound_label": "Tap for sound",
-        "sound_off_label": "Sound on",
-        "eyebrow": "Pay it forward",
-        "heading": "A gift, from one woman to another",
-        "text": "<p>For a little while now, every online order has been finding its way to its new home with an unexpected surprise, an extra garment and a little gift from us. 🤍</p><p>It’s our way of paying it forward, spreading some kindness and adding a little unexpected joy to your day. And the beautiful messages we’ve received in return have warmed our hearts more than you know.</p><p>The idea is simple: perhaps it’s a little treat just for you, or perhaps you’ll pass it along to someone who would love it just as much.</p><p>Because we believe that lovely things are even lovelier when shared.</p><p>A little kindness, a little surprise, and a whole lot of love from us to you.</p>",
-        "button_label": "Shop New In",
-        "button_link": "/collections/all?sort_by=created-descending",
-        "anchor": "pay-it-forward",
-        "video": "shopify://files/videos/Gypsey-Rose-Pay-It-Forward.mp4"
+        "custom_liquid": "<style>#brk-ov{position:fixed;inset:0;background:rgba(0,0,0,.45);display:none;align-items:center;justify-content:center;z-index:2147483000;padding:16px}#brk-box{position:relative;background:#e8338f;color:#fff;max-width:560px;width:100%;padding:48px 40px;box-shadow:0 10px 40px rgba(0,0,0,.3)}#brk-box h2{margin:0 0 12px;font-size:30px;line-height:1.2;color:#fff}#brk-box .ln{width:48px;height:2px;background:#fff;margin:0 0 20px}#brk-box .sb{font-size:22px;font-weight:700;margin:0 0 16px;color:#fff}#brk-box p{margin:0;font-size:17px;line-height:1.6;color:#fff}#brk-x{position:absolute;top:10px;right:14px;background:none;border:0;color:#fff;font-size:32px;line-height:1;cursor:pointer}</style><div id=\"brk-ov\" role=\"dialog\" aria-modal=\"true\" aria-labelledby=\"brk-t\"><div id=\"brk-box\"><button id=\"brk-x\" aria-label=\"Close\">&times;</button><h2 id=\"brk-t\">We’re taking a little break.</h2><div class=\"ln\"></div><p class=\"sb\">23rd December - 11th January</p><p>All online orders placed between the 23rd of December and the 11th of January will only be fulfilled on the 11th of January.</p></div></div><script>(function(){var k='brk_popup_seen';if(new Date()>new Date('2027-01-12T00:00:00+02:00'))return;try{if(sessionStorage.getItem(k))return}catch(e){}var o=document.getElementById('brk-ov');o.style.display='flex';function c(){o.style.display='none';try{sessionStorage.setItem(k,'1')}catch(e){}}document.getElementById('brk-x').onclick=c;o.addEventListener('click',function(e){if(e.target===o)c()});document.addEventListener('keydown',function(e){if(e.key==='Escape')c()})})();</script>",
+        "color_scheme": "background-1",
+        "padding_top": 40,
+        "padding_bottom": 52
       }
     }
   },
@@ -330,6 +340,7 @@
     "categories",
     "gypsey_story",
     "gypsey_faq",
-    "newsletter"
+    "newsletter",
+    "custom_liquid_TY6Kg7"
   ]
 }
