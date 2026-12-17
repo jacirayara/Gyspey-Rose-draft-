@@ -74,11 +74,22 @@
         "padding_top": 24,
         "padding_bottom": 32
       }
+    },
+    "custom_liquid_VQPwRQ": {
+      "type": "custom-liquid",
+      "name": "t:sections.custom-liquid.presets.name",
+      "settings": {
+        "custom_liquid": "{% if cart.item_count > 0 %}<div id=\"gr-gift\" style=\"max-width:720px;margin:24px auto;padding:20px;border:1px solid #e8338f;border-radius:6px;\"><label style=\"display:flex;gap:10px;align-items:center;font-weight:600;cursor:pointer;\"><input type=\"checkbox\" id=\"gr-gift-cb\" {% if cart.attributes['Gift'] == 'Yes' %}checked{% endif %}> This order is a gift</label><div id=\"gr-gift-wrap\" style=\"margin-top:12px;display:none;\"><label for=\"gr-gift-msg\" style=\"display:block;margin-bottom:6px;\">Add a personal note for the recipient</label><textarea id=\"gr-gift-msg\" rows=\"4\" maxlength=\"300\" style=\"width:100%;padding:10px;\">{{ cart.attributes['Gift message'] }}</textarea></div></div><script>(function(){var cb=document.getElementById('gr-gift-cb'),ta=document.getElementById('gr-gift-msg'),w=document.getElementById('gr-gift-wrap'),t;function show(){w.style.display=cb.checked?'block':'none'}function save(){fetch('/cart/update.js',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({attributes:{'Gift':cb.checked?'Yes':'','Gift message':cb.checked?ta.value:''}})})}cb.addEventListener('change',function(){show();save()});ta.addEventListener('input',function(){clearTimeout(t);t=setTimeout(save,400)});ta.addEventListener('blur',save);show()})();</script>{% endif %}",
+        "color_scheme": "background-1",
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
     }
   },
   "order": [
     "cart-items",
     "cart-upsell",
+    "custom_liquid_VQPwRQ",
     "cart-footer",
     "returns"
   ]
